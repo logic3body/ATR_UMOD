@@ -1,0 +1,28 @@
+# Dataset (large, external)
+database/
+images_ir/
+labels_ir/
+
+# YOLO training outputs
+runs/
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model predictions (regenerate after training)
+predictions/
+submission/
