@@ -1,6 +1,6 @@
 # UAV Vehicle Detection
 
-UAV航拍车辆目标检测，国防科技大学2025年课程项目。
+UAV航拍车辆目标检测。
 
 ## 数据集
 
